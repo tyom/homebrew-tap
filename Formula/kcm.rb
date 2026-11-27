@@ -1,9 +1,9 @@
 class Kcm < Formula
   desc "Keychain Master - Secure secret management for macOS"
   homepage "https://github.com/tyom/kcm"
-  url "https://github.com/tyom/kcm/releases/download/v0.5.0/kcm"
-  version "0.5.0"
-  sha256 "a7d1b53f5149190aedc5eb11054a6df925aa61211a0d5f3d3337185b21ae27ca"
+  url "https://github.com/tyom/kcm/releases/download/v0.6.0/kcm"
+  version "0.6.0"
+  sha256 "e55c7ec8c5e47082d6341fd0bb9b0d1ef2d961c76f36afdfc299340c925a1590"
   license "MIT"
 
   depends_on :macos
